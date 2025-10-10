@@ -8,6 +8,7 @@ the final pdf is "hepr101_images_with_hindi_overlay.pdf"
   Ncert_Pdf_translate2.ipynb => https://colab.research.google.com/drive/180nJzsvKBvjp8G1jSftr_xd1B9UkLtmx?authuser=1#scrollTo=UGxhY4s4oS6y
 
 
+---
 
 ````markdown
 # NCERT PDF Translator (English to Hindi) 📖
