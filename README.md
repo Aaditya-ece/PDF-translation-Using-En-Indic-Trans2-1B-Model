@@ -10,7 +10,6 @@ the final pdf is "hepr101_images_with_hindi_overlay.pdf"
 
 ---
 
-````markdown
 # NCERT PDF Translator (English to Hindi) 📖
 
 This project provides a Python script to automatically download NCERT textbook chapters,
@@ -143,4 +142,3 @@ The script follows a five-step process for each PDF file:
 -   **NCERT** for providing high-quality educational materials.
 -   **AI4Bharat** for creating and open-sourcing the powerful IndicTrans2 translation models.
 
----
